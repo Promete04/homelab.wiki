@@ -11,4 +11,6 @@ Some important changes have been made. Due to the power shortage that happened t
 Today I made some changes I had on my backlog.
   * Changed the draw.io diagram to reflect the changes made in the last entry and also the adding of the service booklore.
   * Although, maybe obvious, I hadn't mounted my samba share in my primary server, so using Jellyfin was as hassle as I had to duplicate the data. Now I can easily save data in my NAS and use it.
-  
+
+## 04/11/1015
+For a couple of weeks I have been working on migrating from Tailscale to a Wireguard+ piHole||Adguard setup. Although I haven't finished that, while changing the config in my router I encountered some issues. Some of those changes made my router restart, making (with unlucky timing) my homelab turn off. In order to solve this issue I have added a [DEBUG_MODE] flag to my UPS script, bypassing the shutting down functionality.
